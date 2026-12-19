@@ -1,7 +1,7 @@
 ### Install
 
 ```bash
-npx skills@latest add <owner/repository> -s  <SKILL1> <SKILL2> <SKILL3>
+npx skills@latest add d-3-ddd/skills -s  <SKILL1> <SKILL2> <SKILL3>
 ```
 
 ### List
