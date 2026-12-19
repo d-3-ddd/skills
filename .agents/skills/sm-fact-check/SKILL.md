@@ -1,5 +1,6 @@
 ---
 name: sm-fact-check
+description: Thoroughly establish evidence and corroborate every claim, prioritizing the most reliable sources, so explanations are as well-evidenced and persuasive as possible. Use for research (market research, competitor research, latest technical best practices) and for explanations on product design, cost optimization and security aimed at the user, internal tech leads and executives, and external stakeholders.
 disable-model-invocation: true
 ---
 
